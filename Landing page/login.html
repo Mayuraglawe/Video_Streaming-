@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Login - Stream Draft</title>
+    
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Archivo+Narrow:ital,wght@0,400..700;1,400..700&family=Bricolage+Grotesque:opsz,wght@12..96,200..800&family=Space+Mono:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+    
+    <!-- Styles -->
+    <link rel="stylesheet" href="style.css"/>
+</head>
+<body class="paper-theme">
+    <div class="global-bg"></div>
+
+    <!-- TopNavBar -->
+    <header class="navbar">
+        <a href="index.html" class="logo font-display-lg">STREAM_DRAFT</a>
+        <nav class="nav-links">
+            <a class="nav-link" href="index.html">Home</a>
+            <a class="nav-link" href="about.html">About</a>
+            <a class="nav-link" href="index.html#specs">Specs</a>
+            <a class="nav-link" href="login.html" style="color:var(--color-primary); font-weight:bold;">Login</a>
+        </nav>
+        <div class="actions">
+            <a href="register.html" class="btn-primary rough-border scribble-hover" style="display:inline-block; text-decoration:none;">
+                JOIN_CREW
+            </a>
+        </div>
+    </header>
+
+    <!-- Page Content -->
+    <div class="page-container">
+        <div style="position:relative; width: 100%; max-width: 480px; margin: 0 auto;">
+            <div class="measure-line measure-top">480px</div>
+            <div class="measure-line measure-side">SEC_ZONE</div>
+            
+            <div class="auth-card rotate-0-5">
+                <div class="auth-header">
+                    <h2 class="font-headline-lg">Access Terminal</h2>
+                    <p class="font-label-sm">Enter your credentials to continue</p>
+                </div>
+                
+                <form id="login-form">
+                    <div class="form-group">
+                        <label class="form-label" for="username">Username / Blueprint ID</label>
+                        <div class="input-wrapper">
+                            <input class="input-field sketch-input scribble-hover" type="text" id="username" name="username" required autocomplete="username" style="width:100%;"/>
+                            <div class="input-scanner"></div>
+                        </div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label class="form-label" for="password">Security Passcode</label>
+                        <div class="input-wrapper">
+                            <input class="input-field sketch-input scribble-hover" type="password" id="password" name="password" required autocomplete="current-password" style="width:100%;"/>
+                            <div class="input-scanner"></div>
+                        </div>
+                    </div>
+                    
+                    <div id="login-error" class="form-error"></div>
+                    
+                    <div class="form-actions">
+                        <button type="submit" class="btn-submit rough-border shading-btn">
+                            <span style="position:relative; z-index:2;">Authenticate</span>
+                        </button>
+                        <a href="forgot-password.html" class="auth-link">Lost your passcode?</a>
+                        <a href="register.html" class="auth-link">Don't have an ID? Join Crew.</a>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-logo font-headline-lg">STREAM_DRAFT</div>
+        <div class="footer-copy font-label-sm">
+            © 2024 ARCHITECT_STREAM. ALL BLUEPRINTS RESERVED.
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+</body>
+</html>

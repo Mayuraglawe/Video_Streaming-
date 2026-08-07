@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>404 - Blueprint Not Found</title>
+    
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Archivo+Narrow:ital,wght@0,400..700;1,400..700&family=Bricolage+Grotesque:opsz,wght@12..96,200..800&family=Space+Mono:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+    
+    <!-- Styles -->
+    <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+    <div class="global-bg"></div>
+
+    <!-- TopNavBar -->
+    <header class="navbar">
+        <a href="index.html" class="logo font-display-lg">STREAM_DRAFT</a>
+        <nav class="nav-links">
+            <a class="nav-link" href="index.html">Home</a>
+            <a class="nav-link" href="about.html">About</a>
+            <a class="nav-link" href="index.html#specs">Specs</a>
+            <a class="nav-link" href="login.html">Login</a>
+        </nav>
+        <div class="actions">
+            <a href="register.html" class="btn-primary rough-border scribble-hover" style="display:inline-block; text-decoration:none;">
+                JOIN_CREW
+            </a>
+        </div>
+    </header>
+
+    <!-- Page Content -->
+    <div class="page-container" style="flex-direction: column; text-align: center;">
+        <div style="position:relative; width: 100%; max-width: 600px; margin: 0 auto;">
+            <div class="measure-line measure-top">600px</div>
+            <div class="measure-line measure-side">ERROR_ZONE</div>
+            
+            <div class="auth-card rotate-n1" style="max-width: 600px; padding: 64px;">
+                <h1 class="font-display-lg" style="color:var(--color-primary-fixed); font-size: 96px; line-height: 1; margin-bottom: 16px;">404</h1>
+                <h2 class="font-headline-lg" style="color:var(--color-primary); margin-bottom: 24px; text-transform: uppercase;">Blueprint Not Found</h2>
+                <p style="color:var(--color-on-surface-variant); margin-bottom: 32px; font-size: 18px;">
+                    The architect hasn't drafted this sector yet. 
+                    <br/>Looks like you've wandered off the grid.
+                </p>
+                
+                <a href="index.html" class="btn-large rough-border shading-btn" style="display:inline-block; text-decoration:none; font-size: 16px; padding: 12px 32px;">
+                    <span style="position:relative; z-index:2;">Return to Base Diagram</span>
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer" style="position: fixed; bottom: 0; width: 100%;">
+        <div class="footer-logo font-headline-lg">STREAM_DRAFT</div>
+        <div class="footer-copy font-label-sm">
+            © 2024 ARCHITECT_STREAM. ALL BLUEPRINTS RESERVED.
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>About - Stream Draft</title>
+    
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Archivo+Narrow:ital,wght@0,400..700;1,400..700&family=Bricolage+Grotesque:opsz,wght@12..96,200..800&family=Space+Mono:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+    
+    <!-- Styles -->
+    <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+    <div class="global-bg"></div>
+
+    <!-- TopNavBar -->
+    <header class="navbar">
+        <a href="index.html" class="logo font-display-lg">STREAM_DRAFT</a>
+        <nav class="nav-links">
+            <a class="nav-link" href="index.html">Home</a>
+            <a class="nav-link" href="about.html" style="color:var(--color-primary); font-weight:bold;">About</a>
+            <a class="nav-link" href="index.html#specs">Specs</a>
+            <a class="nav-link" href="login.html">Login</a>
+        </nav>
+        <div class="actions">
+            <a href="register.html" class="btn-primary rough-border scribble-hover" style="display:inline-block; text-decoration:none;">
+                JOIN_CREW
+            </a>
+        </div>
+    </header>
+
+    <!-- Page Content -->
+    <div class="page-container" style="align-items: flex-start; padding-top: 64px;">
+        
+        <div class="technical-grid">
+            
+            <!-- Left Sidebar -->
+            <div class="tech-sidebar">
+                <div style="font-weight:bold; color:var(--color-primary); font-size:16px;">// SPEC_SHEET</div>
+                <div>PROJECT START: <span class="tech-highlight">Q3 2024</span></div>
+                <div>FRAMEWORK: <span class="tech-highlight">VANILLA_JS</span></div>
+                <div>BACKEND: <span class="tech-highlight">SPRING_BOOT</span></div>
+                <div>DATABASE: <span class="tech-highlight">POSTGRESQL</span></div>
+                
+                <div class="tech-diagram">
+                    <span class="material-symbols-outlined" style="font-size: 48px; color: var(--color-primary-fixed);">account_tree</span>
+                    <br/>DISTRIBUTED_NODES
+                </div>
+            </div>
+
+            <!-- Main Content -->
+            <div class="about-content" style="background-color: rgba(18,20,20,0.6); backdrop-filter:blur(4px); padding:32px; border:1px solid rgba(0,251,251,0.2);">
+                <div class="measure-line measure-top">100%_WIDTH</div>
+
+                <h1 class="font-display-lg" style="color:var(--color-primary); transform:rotate(-0.5deg); margin-bottom: 24px;">The Blueprint <br/>Architecture</h1>
+                
+                <div style="margin-bottom: 32px;">
+                    <h2 class="font-headline-lg-mobile" style="color:var(--color-secondary-fixed); margin-bottom: 12px; border-bottom:1px solid var(--color-outline); padding-bottom:8px;">01. The Vision</h2>
+                    <p style="color:var(--color-on-surface-variant);">
+                        STREAM_DRAFT is not just another video platform. It is a carefully architected ecosystem designed for absolute purity in media consumption. We stripped away the bloat, the algorithms, and the noise, leaving only the <span class="tech-highlight">raw blueprint</span> of entertainment.
+                    </p>
+                </div>
+                
+                <div style="margin-bottom: 32px;">
+                    <h2 class="font-headline-lg-mobile" style="color:var(--color-secondary-fixed); margin-bottom: 12px; border-bottom:1px solid var(--color-outline); padding-bottom:8px;">02. Technical Implementation</h2>
+                    <p style="color:var(--color-on-surface-variant);">
+                        Built on a distributed microservices architecture, our platform handles 4K HDR transcoding in real-time. The front-end utilizes a purely Vanilla web stack, completely eliminating CSS framework bloat and ensuring sub-millisecond DOM render times.
+                    </p>
+                    <p style="color:var(--color-on-surface-variant); margin-top: 16px;">
+                        Every pixel is accounted for. Every packet is drafted precisely.
+                    </p>
+                </div>
+                
+                <div style="display:flex; justify-content:flex-start; margin-top: 16px;">
+                    <a href="register.html" class="btn-large rough-border shading-btn" style="text-decoration:none; display:inline-block; font-size: 16px; padding: 12px 32px;">
+                        <span style="position:relative; z-index:2;">INITIALIZE ACCOUNT DRAFT -></span>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Right Sidebar -->
+            <div class="tech-sidebar tech-sidebar-right">
+                <div style="font-weight:bold; color:var(--color-primary); font-size:16px;">// TELEMETRY</div>
+                <div>UPTIME: <span class="tech-highlight">99.999%</span></div>
+                <div>LATENCY: <span class="tech-highlight">< 12ms</span></div>
+                <div>ENCRYPTION: <span class="tech-highlight">AES-256</span></div>
+                <div>AUTH: <span class="tech-highlight">JWT_SECURE</span></div>
+                
+                <div class="tech-diagram">
+                    <span class="material-symbols-outlined" style="font-size: 48px; color: var(--color-primary-fixed);">router</span>
+                    <br/>GATEWAY_ACTIVE
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-logo font-headline-lg">STREAM_DRAFT</div>
+        <div class="footer-copy font-label-sm">
+            © 2024 ARCHITECT_STREAM. ALL BLUEPRINTS RESERVED.
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+</body>
+</html>
