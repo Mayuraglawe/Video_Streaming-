@@ -4,3 +4,7 @@ server:
 spring:
   application:
     name: upload-service
+
+app:
+  jwt:
+    secret: ${JWT_SECRET:my-super-secret-key-change-in-production-256bit-min-length}

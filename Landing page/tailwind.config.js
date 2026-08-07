@@ -1,0 +1,92 @@
+tailwind.config = {
+    darkMode: "class",
+    theme: {
+        extend: {
+            "colors": {
+                "on-primary": "#520071",
+                "secondary": "#d3fbff",
+                "surface-tint": "#ecb2ff",
+                "on-primary-fixed": "#320047",
+                "on-surface": "#e5e2e1",
+                "error": "#ffb4ab",
+                "surface-bright": "#3a3939",
+                "surface-container-highest": "#353534",
+                "surface-dim": "#131313",
+                "surface": "#131313",
+                "secondary-fixed-dim": "#00dbe9",
+                "tertiary": "#c8c6c5",
+                "on-error": "#690005",
+                "primary-fixed-dim": "#ecb2ff",
+                "primary-container": "#bd00ff",
+                "on-primary-container": "#ffffff",
+                "surface-container-high": "#2a2a2a",
+                "surface-variant": "#353534",
+                "primary-fixed": "#f8d8ff",
+                "tertiary-fixed-dim": "#c8c6c5",
+                "on-secondary-container": "#00686f",
+                "on-tertiary-fixed-variant": "#474646",
+                "on-tertiary-fixed": "#1c1b1b",
+                "on-tertiary-container": "#fcffff",
+                "on-surface-variant": "#d4c0d7",
+                "inverse-primary": "#9900cf",
+                "on-background": "#e5e2e1",
+                "on-primary-fixed-variant": "#74009f",
+                "secondary-fixed": "#7df4ff",
+                "surface-container": "#201f1f",
+                "on-error-container": "#ffdad6",
+                "on-tertiary": "#313030",
+                "outline": "#9d8ba0",
+                "tertiary-container": "#777575",
+                "primary": "#ecb2ff",
+                "secondary-container": "#00eefc",
+                "surface-container-lowest": "#0e0e0e",
+                "outline-variant": "#514255",
+                "inverse-on-surface": "#313030",
+                "background": "#131313",
+                "tertiary-fixed": "#e5e2e1",
+                "on-secondary-fixed": "#002022",
+                "on-secondary": "#00363a",
+                "on-secondary-fixed-variant": "#004f54",
+                "inverse-surface": "#e5e2e1",
+                "error-container": "#93000a",
+                "surface-container-low": "#1c1b1b"
+            },
+            "borderRadius": {
+                "DEFAULT": "0.125rem",
+                "lg": "0.25rem",
+                "xl": "0.5rem",
+                "full": "0.75rem"
+            },
+            "spacing": {
+                "gutter": "24px",
+                "stack-md": "24px",
+                "stack-sm": "12px",
+                "container-max": "1440px",
+                "unit": "8px",
+                "margin-mobile": "20px",
+                "margin-desktop": "64px",
+                "stack-lg": "48px"
+            },
+            "fontFamily": {
+                "label-sm": ["Inter"],
+                "display-lg": ["Montserrat"],
+                "body-lg": ["Inter"],
+                "headline-lg": ["Montserrat"],
+                "label-md": ["Inter"],
+                "headline-lg-mobile": ["Montserrat"],
+                "headline-md": ["Montserrat"],
+                "body-md": ["Inter"]
+            },
+            "fontSize": {
+                "label-sm": ["12px", { "lineHeight": "16px", "letterSpacing": "0.1em", "fontWeight": "500" }],
+                "display-lg": ["72px", { "lineHeight": "80px", "letterSpacing": "-0.04em", "fontWeight": "800" }],
+                "body-lg": ["18px", { "lineHeight": "28px", "fontWeight": "400" }],
+                "headline-lg": ["48px", { "lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                "label-md": ["14px", { "lineHeight": "20px", "letterSpacing": "0.05em", "fontWeight": "600" }],
+                "headline-lg-mobile": ["32px", { "lineHeight": "40px", "fontWeight": "700" }],
+                "headline-md": ["32px", { "lineHeight": "40px", "fontWeight": "600" }],
+                "body-md": ["16px", { "lineHeight": "24px", "fontWeight": "400" }]
+            }
+        }
+    }
+};

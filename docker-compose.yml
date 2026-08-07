@@ -1,5 +1,9 @@
 version: '3.8'
 
+# Note: In production, inject JWT_SECRET as an environment variable to all services
+# Example:
+# environment:
+#   - JWT_SECRET=your-256-bit-secret-key
 services:
   postgres:
     image: postgres:16

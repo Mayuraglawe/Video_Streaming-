@@ -1,0 +1,21 @@
+server:
+  port: 8085
+
+spring:
+  application:
+    name: auth-service
+  datasource:
+    url: jdbc:postgresql://localhost:5432/default_db
+    username: postgres
+    password: password
+  jpa:
+    hibernate:
+      ddl-auto: update
+    properties:
+      hibernate:
+        default_schema: auth
+
+app:
+  jwt:
+    secret: ${JWT_SECRET:my-super-secret-key-change-in-production-256bit-min-length}
+    expiration-ms: 86400000   # 24 hours
