@@ -43,11 +43,11 @@
                     <p class="font-label-sm">Enter your credentials to continue</p>
                 </div>
                 
-                <form id="login-form">
+                <form id="login-form" autocomplete="on">
                     <div class="form-group">
-                        <label class="form-label" for="username">Username / Blueprint ID</label>
+                        <label class="form-label" for="username">Email / Blueprint ID</label>
                         <div class="input-wrapper">
-                            <input class="input-field sketch-input scribble-hover" type="text" id="username" name="username" required autocomplete="username" style="width:100%;"/>
+                            <input class="input-field sketch-input scribble-hover" type="email" id="username" name="email" required autocomplete="email" style="width:100%;"/>
                             <div class="input-scanner"></div>
                         </div>
                     </div>
@@ -82,7 +82,13 @@
         </div>
     </footer>
 
+    <!-- Inline styles for auth feedback -->
+    <style>
+        .form-error  { color: #ff6b6b; font-family: var(--font-label); font-size: 12px; margin: 8px 0; display: none; }
+        .form-success { color: var(--color-primary-fixed); font-family: var(--font-label); font-size: 12px; margin: 8px 0; display: none; }
+        .btn-submit:disabled { opacity: 0.6; cursor: not-allowed; }
+    </style>
     <!-- Scripts -->
-    <script src="script.js"></script>
+    <script src="auth.js"></script>
 </body>
 </html>

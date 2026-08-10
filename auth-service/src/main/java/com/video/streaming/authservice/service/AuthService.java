@@ -37,20 +37,20 @@ public class AuthService {
                 .role(Role.USER)
                 .build();
         
-        userRepository.save(user);
+        var savedUser = userRepository.save(user);
 
-        // Map to UserDetails
+        // Map savedUser to UserDetails
         var userDetails = new org.springframework.security.core.userdetails.User(
-                user.getEmail(),
-                user.getPassword(),
-                java.util.Collections.singletonList(new org.springframework.security.core.authority.SimpleGrantedAuthority("ROLE_" + user.getRole().name()))
+                savedUser.getEmail(),
+                savedUser.getPassword(),
+                java.util.Collections.singletonList(new org.springframework.security.core.authority.SimpleGrantedAuthority("ROLE_" + savedUser.getRole().name()))
         );
 
-        var jwtToken = jwtService.generateToken(userDetails, user.getUsername());
-        
+        var jwtToken = jwtService.generateToken(userDetails, savedUser.getUsername());
+
         return AuthResponse.builder()
                 .token(jwtToken)
-                .username(user.getUsername())
+                .username(savedUser.getUsername())
                 .expiresIn(jwtService.getExpirationTime())
                 .build();
     }
